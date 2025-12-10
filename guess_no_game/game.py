@@ -9,4 +9,4 @@ while(a!=n):
         print("Enter Lower No Please :")
     elif(a<n):
         print("Enter Higher No Please :")
-print(f"You Guess the Number Correctly At {guesses} Attempt")
+print(f"You Guess the Number {n} Correctly At {guesses} Attempt")
